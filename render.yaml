@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: haier-voice-relay
+    runtime: node
+    plan: free
+    region: frankfurt
+    buildCommand: npm ci
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: UPSTREAM_HTTP
+        value: https://haier-voice.haier-skylloq-tv.workers.dev
+      - key: UPSTREAM_WS
+        value: wss://haier-voice.haier-skylloq-tv.workers.dev
+      - key: KEEPALIVE_MS
+        value: "60000"
+      - key: NODE_VERSION
+        value: "22.16.0"
