@@ -1,0 +1,17 @@
+{
+  "name": "haier-voice-render-relay",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Stateless HTTPS and WebSocket relay for Haier Voice",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "ws": "^8.18.3"
+  }
+}
